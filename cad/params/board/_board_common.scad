@@ -22,3 +22,4 @@ GPIO_H_MM  = 9.0;              // header body height (reference)
 HAT_CLEARANCE_H_MM = 20;       // design target headroom
 HAT_CLEARANCE_PAD_MM = 2.0;    // side tolerance margin
 
+

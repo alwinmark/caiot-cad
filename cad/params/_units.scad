@@ -1,5 +1,5 @@
 // Structural / default
-COPPER_BAND_WIDTH_MM = 20;
+COPPER_BAND_WIDTH_MM = 30;
 
 // Manufacturability floors
 COPPER_BAND_THICKNESS_FLOOR_MM = 1.0;

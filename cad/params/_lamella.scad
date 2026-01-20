@@ -1,0 +1,11 @@
+/*
+https://de.aliexpress.com/item/1005010277728339.html?spm=a2g0o.tesla.0.0.6638dCkJdCkJzg&pdp_npi=6%40dis%21USD%21%245.50%21%245.28%21%21%21%21%21%40210385db17689335467971467e5e3d%2112000051755175300%21btfpre%21%21%21%211%210%21&afTraceInfo=1005010277728339__pc__c_ppc_item_bridge_pc_related_wf__vJA4JCM__1768933547159&gatewayAdapt=glo2deu
+
+60x30mm mit 100mm länge
+*/
+
+LAMELLA_HEIGHT_MM = 100;
+LAMELLA_WIDTH_MM = 60;
+LAMELLA_FIN_DEPTH_MM = 27;
+LAMELLA_FIN_COUNT= 30;
+
