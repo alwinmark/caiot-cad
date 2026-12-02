@@ -1,0 +1,5 @@
+---
+name: quality-review
+description: Independently inspect task implementation, architecture, design, documentation and evidence; persist findings.
+---
+Terra compares actual diff against requirements, BDD, ADRs and designs. Assess readability, naming, comments (retain useful rationale), cyclomatic complexity, cohesion, coupling, separation of concerns, duplication, error paths, test coverage and remaining fake production behavior. Check documentation and whether PlantUML or equivalent diagrams clarify architecture; keep diagram source versioned. For CAD inspect constraints, dimensions, interference and reproducibility. Record findings in review/<task-id>.md with stable IDs, severity, evidence/file references, expected correction and verification; preserve original findings and append resolution/recheck status. Distinguish blocking defects from suggestions. Run checks independently where possible and list unrun checks. Luna fixes findings; Terra rechecks material fixes. Sol accepts only when blockers resolved or explicitly accepted by human.
