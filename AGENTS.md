@@ -1,2 +1,5 @@
 # CAIOT agent lifecycle
 Sol is the main agent and owns the root ToDo.md. Use Luna for implementation and Terra for independent review. Follow docs/agent-workflow.md and the repository skills in .agents/skills. Read the existing checklist and Git state before work. Never reset a matching in-progress checklist. New task branches initialize a fresh checklist. Work on task branches; do not merge without human approval. Preserve legacy cad/ until migration parity is approved. Keep requirements CAD-kernel independent. If native subagents are unavailable, disclose that limitation and do not label sequential self-review independent. Ask the human about consequential ambiguity before implementation. Never fabricate tests, reviews or execution evidence.
+
+## Architecture baseline
+All agents must read `docs/architecture/caiot-arc42.md` and `docs/architecture/ADR-CAIOT.md` before relevant work. ADR-001–015 govern accepted architecture decisions; distinguish proposals and draft arc42 sections from binding decisions. Escalate conflicts to the human; never silently supersede an ADR. Historical CAD tooling notes do not override the current migration requirement.
